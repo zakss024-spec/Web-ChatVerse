@@ -65,7 +65,7 @@ export default function App() {
           <p className="sub">Geser layar untuk memutar jalannya.</p>
           <div className="btns">
             <button className="cta" onClick={toggle}>{on ? "Matikan suara" : "Nyalakan suara"}</button>
-            <a className="ghost" href="https://github.com/zakss024-spec/ChatVerse" target="_blank" rel="noreferrer">Lihat di GitHub</a>
+            <a className="ghost" href="https://github.com/zakss024-spec/Web-ChatVerse" target="_blank" rel="noreferrer">Lihat di GitHub</a>
           </div>
         </section>
         <section className="manifest">{lines.map((l) => <p className="mline" key={l}>{l}</p>)}</section>
